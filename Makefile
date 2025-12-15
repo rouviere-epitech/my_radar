@@ -4,10 +4,20 @@ LDFLAGS = -lcsfml-graphics -lcsfml-window -lcsfml-system -lcsfml-audio
 
 NAME = my_radar
 
+SRC = my_radar.c \
+	lib/display_functions.c \
+	lib/basics_functions.c  \
+	lib/game_functions.c \
+	lib/circles_handling.c  \
+	lib/parse_file.c \
+	lib/background.c \
+	lib/tower.c \
+	lib/parse_towers.c
+
 all: $(NAME)
 
 $(NAME): $(OBJ)
-	$(CC) my_radar.c -o $(NAME) $(LDFLAGS)
+	$(CC) $(SRC) -o $(NAME) $(LDFLAGS) -I include
 
 clean:
 	rm -f $(OBJ)
