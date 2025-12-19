@@ -15,6 +15,7 @@
     #include <fcntl.h>
     #include <sys/stat.h>
     #include "structure.h"
+    #include <math.h>
     #include "game.h"
 int my_putstr(const char *str);
 int my_put_nbr(int n);
