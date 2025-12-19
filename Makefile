@@ -12,12 +12,16 @@ SRC = my_radar.c \
 	lib/parse_file.c \
 	lib/background.c \
 	lib/tower.c \
-	lib/parse_towers.c
+	lib/parse_towers.c \
+	lib/parse_aircraft.c \
+	lib/aircraft.c \
+	lib/create_aircraft.c \
+	lib/rotation.c
 
 all: $(NAME)
 
 $(NAME): $(OBJ)
-	$(CC) $(SRC) -o $(NAME) $(LDFLAGS) -I include
+	$(CC) $(SRC) -o $(NAME) $(LDFLAGS) -I include -lm
 
 clean:
 	rm -f $(OBJ)
