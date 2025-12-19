@@ -78,13 +78,13 @@ int add_tower(tower_list_t *list, int x, int y, int radius)
     return 0;
 }
 
-void draw_towers(sf_render_window_t *window, tower_list_t *list)
+void draw_towers(sf_render_window_t *window, tower_list_t *list, int j)
 {
     tower_t *current = list->head;
 
     while (current != NULL) {
         sfRenderWindow_drawCircleShape(window, current->circle, NULL);
-        if (current->sprite) {
+        if (current->sprite && j == 1) {
             sfRenderWindow_drawSprite(window, current->sprite, NULL);
         }
         current = current->next;
