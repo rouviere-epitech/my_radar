@@ -7,7 +7,7 @@
 
 #include "my.h"
 
-static int my_atoi(char *str)
+int my_atoi(char *str)
 {
     int result = 0;
     int sign = 1;
@@ -71,7 +71,7 @@ static int fill_tokens(char **tokens, char *line)
     return 0;
 }
 
-static char **split_line(char *line)
+char **split_line(char *line)
 {
     char **tokens = malloc(sizeof(char *) * 10);
 
@@ -84,7 +84,7 @@ static char **split_line(char *line)
     return tokens;
 }
 
-static void free_tokens(char **tokens)
+void free_tokens(char **tokens)
 {
     if (!tokens)
         return;
